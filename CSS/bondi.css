@@ -1,0 +1,215 @@
+body {
+  font-family: "roboto", sans-serif;
+}
+:root {
+  --dark-color: #19283f;
+  --main-color: #33d1cc;
+  --green-color: #33d1cc;
+  --yellow-color: #ffc400;
+  --section-color: #eff7fa;
+}
+/* start nav bar */
+.navbar {
+  background-color: var(--dark-color);
+}
+.navbar .navbar-nav .nav-link {
+  color: white;
+}
+.navbar .navbar-nav .nav-link.active,
+.navbar .navbar-nav .nav-link:hover,
+.navbar .navbar-nav .nav-link:focus {
+  color: var(--main-color);
+}
+.navbar .navbar-toggler {
+  color: white;
+  font-weight: 25px;
+  border-color: white;
+}
+.navbar .navbar-toggler:focus {
+  box-shadow: none;
+}
+.navbar .search {
+  border-left: 1px solid var(--main-color);
+}
+.navbar .search i {
+  color: var(--main-color) !important;
+  cursor: pointer;
+}
+.main-btn {
+  background-color: red;
+  color: var(--yellow-color);
+  outline: none;
+  border: none;
+}
+
+/* end nav bar */
+/* start landing */
+.landing {
+  background-color: var(--dark-color);
+  min-height: calc(100vh - 70px);
+}
+/* end  landing */
+/* start features */
+.main-title::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 120px;
+  height: 2px;
+  background-color: var(--main-color);
+}
+.features .icon-holder {
+  height: 200px;
+}
+.features .icon-holder svg {
+  left: 50%;
+  transform: translateX(-50%);
+}
+.features .icon-holder .number {
+  font-size: 12rem;
+  color: var(--section-color);
+}
+.features .icon-holder .icon {
+  color: var(--green-color);
+}
+.features .feat h4 {
+  color: var(--yellow-color);
+}
+/* end features */
+/* start our works */
+.our-works {
+  background-color: var(--section-color);
+}
+.our-works ul li {
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  font-weight: bold;
+}
+.our-works ul li.active {
+  background-color: red;
+  color: var(--yellow-color);
+}
+.our-works ul li:hover {
+  color: red;
+}
+.our-works .box {
+  padding: 5px;
+  cursor: pointer;
+  overflow: hidden;
+  position: relative;
+}
+.our-works .box::after {
+  content: attr(data-work);
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  left: 5px;
+  top: 5px;
+  width: calc(100% - 10px);
+  height: calc(100% - 10px);
+  font-weight: bold;
+  color: white;
+  background-color: #33d1cca8;
+  transition: 0.3s;
+  transform: translate(calc(-100% - 5px));
+  font-size: 1.5rem;
+}
+.our-works .box:hover::after {
+  transform: translate(0);
+}
+/* end our works */
+/* start stuff */
+.stuff .discription {
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+/* end stuff */
+/* start team */
+.teams {
+  background-color: var(--section-color);
+}
+.teams h2 {
+  color: var(--yellow-color);
+  font-size: 2rem;
+  font-weight: bolder;
+}
+.teams .box h3 {
+  background-color: var(--main-color);
+  color: white;
+}
+.teams .box p {
+  background-color: white;
+}
+/* end team */
+/* start project */
+.project {
+  background-color: var(--dark-color);
+}
+
+/* end project */
+/* start blogs */
+.blogs .box {
+  border: 1px solid #ddd;
+}
+
+/* end blogs */
+/* start subscribe */
+.subscribe {
+  background-color: var(--yellow-color);
+}
+.subscribe form input[type="text"] {
+  background-color: transparent;
+  border: none;
+  outline: none;
+  border-bottom: 1px solid white;
+}
+.subscribe input::placeholder {
+  color: white;
+  font-weight: bold;
+}
+.subscribe input[type="submit"] {
+  outline: none;
+  border: none;
+  background-color: black;
+  padding: 0;
+  color: var(--yellow-color);
+  width: fit-content;
+} /* end subscribe */
+/* Start Footer */
+.footer {
+  background-color: var(--dark-color);
+}
+.footer .copyright > span {
+  color: var(--green-color);
+}
+.footer .copyright div span {
+  color: var(--yellow-color);
+}
+.footer .contact ul li a {
+text-decoration: none;
+}
+.footer .contact ul i {
+  width: 20px;
+  height: 20px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+.footer .facebook {
+  background-color: #1877f2;
+}
+.footer .twitter {
+  background-color: #1da1f2;
+}
+.footer .linkedin {
+  background-color: #0077b5;
+}
+.footer .youtube {
+  background-color: #ff0000;
+}
+/* End Footer */
